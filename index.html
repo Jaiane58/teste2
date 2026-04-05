@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>PlanejaFlow</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>PlanejaFlow</h1>
+    <button id="btnLogin">Entrar</button>
+  </header>
+
+  <!-- USUÁRIO -->
+  <div id="userBox" class="user-box hidden">
+    <p id="userName"></p>
+  </div>
+
+  <!-- SALDO -->
+  <div class="saldo">
+    <p>Saldo disponível</p>
+    <h2 id="saldo">R$ 0,00</h2>
+  </div>
+
+  <!-- CARDS -->
+  <div class="cards">
+    <div class="card receita">
+      <p>Entradas</p>
+      <h3 id="receita">0</h3>
+    </div>
+
+    <div class="card despesa">
+      <p>Saídas</p>
+      <h3 id="despesa">0</h3>
+    </div>
+  </div>
+
+  <!-- ADICIONAR -->
+  <div class="add-box">
+    <input id="nome" placeholder="Nome (ex: Mercado)">
+    <input id="valor" placeholder="Valor (ex: 50)">
+    <button id="btnAdd">Adicionar</button>
+  </div>
+
+  <!-- EXTRATO -->
+  <div class="extrato">
+    <h3>Movimentações</h3>
+    <div id="lista"></div>
+  </div>
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
